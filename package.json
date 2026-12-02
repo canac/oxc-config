@@ -40,14 +40,14 @@
   "devDependencies": {
     "@types/node": "^26.6.6",
     "oxfmt": "^0.72.0",
-    "oxlint": "^1.87.0",
-    "oxlint-tsgolint": "^7.0.2004",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
     "oxfmt": ">=0.72.0 <1.0.0",
-    "oxlint": "^1.87.0",
-    "oxlint-tsgolint": "^7.0.0"
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2008"
   },
   "peerDependenciesMeta": {
     "oxfmt": {
