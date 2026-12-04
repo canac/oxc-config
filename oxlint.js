@@ -188,7 +188,7 @@ const config = {
     "unicorn/prefer-top-level-await": "error",
     "unicorn/prefer-type-error": "error",
     "unicorn/require-array-join-separator": "error",
-    "unicorn/text-encoding-identifier-case": "error",
+    "unicorn/text-encoding-identifier-case": ["error", { withDash: true }],
     "unicorn/throw-new-error": "error",
   },
 };
