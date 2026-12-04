@@ -1,3 +1,1 @@
-import base from "./oxfmt.js";
-
-export default base;
+export { default } from "./oxfmt.js";
