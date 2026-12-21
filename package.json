@@ -42,13 +42,13 @@
     "lefthook": "^2.2.4",
     "oxfmt": "^0.72.0",
     "oxlint": "^1.96.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "tsrs": "^7.1.0",
     "typescript": "^7.1.2"
   },
   "peerDependencies": {
     "oxfmt": ">=0.72.0 <1.0.0",
     "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2008"
+    "tsrs": "^7.1.0"
   },
   "peerDependenciesMeta": {
     "oxfmt": {
@@ -57,7 +57,7 @@
     "oxlint": {
       "optional": true
     },
-    "oxlint-tsgolint": {
+    "tsrs": {
       "optional": true
     }
   },

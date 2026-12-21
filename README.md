@@ -5,7 +5,7 @@ Shared [oxlint](https://oxc.rs/docs/guide/usage/linter) and [oxfmt](https://oxc.
 ## Install
 
 ```sh
-pnpm add -D @canac/oxc-config oxlint oxlint-tsgolint oxfmt
+pnpm add -D @canac/oxc-config oxlint tsrs oxfmt
 ```
 
 ## Usage
